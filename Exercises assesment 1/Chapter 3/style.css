@@ -1,0 +1,52 @@
+body { /* ===== BASIC PAGE STYLE ===== */
+    font-family: Arial, sans-serif;
+    background-color: #eef8ff;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 { /* Style for the main title */
+    color: #004080;
+}
+
+/* Gallery Section */
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+ /* Each image container */
+.gallery-item {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 280px;
+}
+/* Image styling */
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+
+    /* CSS filters */
+    filter: brightness(95%) contrast(110%) saturate(120%);
+}
+/* License text under each image */
+.license {
+    font-size: 0.85em;
+    color: #555;
+    margin-top: 5px;
+}
+
+/* This is for the bonus at the bottom */
+.box {
+    display: inline-block;
+    font-size: 20px;
+    margin: 25px;
+    line-height: 200px;
+    text-align: center;
+    width: 200px;
+    height: 200px;
+    background: white;
+}

@@ -1,0 +1,139 @@
+/*  BODY */
+/* Removes default margin and sets font style */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/*  HEADER  */
+/* Styles the top section with title and navigation */
+header {
+    background: #000000e7; /* dark background */
+    color: #1f1e8f; /* text color */
+    text-align: center; /* center everything */
+    padding: 40px; /* space inside header */
+}
+
+/* Title inside header */
+header h1 {
+    margin: 0; /* remove default margin */
+    font-size: 40px; /* large title */
+}
+
+/*  NAVIGATION */
+/* Removes bullet points and spacing */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+/* Displays menu items in a row */
+nav li {
+    display: inline;
+    margin: 0 20px; /* space between links */
+}
+
+/* Styles navigation links */
+nav a {
+    color: white;
+    text-decoration: none; /* remove underline */
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Hover effect for links */
+nav a:hover {
+    color: #7a8238; /* changes color when hovered */
+}
+
+/*  MAIN LAYOUT  */
+/* Creates a flexible layout for main content */
+main {
+    display: flex; /* side-by-side layout */
+    max-width: 1200px; /* limit width */
+    margin: 30px auto; /* center horizontally */
+    gap: 30px; /* space between sections */
+    padding: 0 20px;
+}
+
+/* LEFT SIDE (WELCOME)*/
+/* Makes welcome section take remaining space */
+.welcome {
+    flex: 1;
+}
+
+/* Headings */
+h2 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+/* Paragraph text */
+p {
+    font-size: 18px;
+    line-height: 1.6; /* better readability */
+}
+
+/* Image inside welcome section */
+.welcome img {
+    width: 100%; /* full width */
+    height: auto;
+    max-height: 250px;
+    object-fit: cover; /* keeps image nicely cropped */
+    border-radius: 5px;
+    display: block;
+}
+
+/* RIGHT SIDEBAR  */
+/* Styles the aside section */
+aside {
+    width: 350px;
+    background: #172d67; /* dark blue background */
+    color: white;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+/* Sidebar title */
+aside h2 {
+    margin-top: 0;
+    color: white;
+}
+
+/* List inside sidebar */
+aside ul {
+    padding-left: 20px;
+    font-size: 18px;
+}
+
+/* List items spacing */
+aside li {
+    margin-bottom: 8px;
+}
+
+/* WOLF IMAGES  */
+/* Displays images side by side */
+.wolf {
+    display: flex;
+    gap: 15px; /* space between images */
+    margin-top: 20px;
+}
+
+/* Individual images */
+.wolf img {
+    width: 160px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+/* FOOTER  */
+/* Styles the bottom section */
+footer {
+    background: #8c15e9; /* purple background */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+}

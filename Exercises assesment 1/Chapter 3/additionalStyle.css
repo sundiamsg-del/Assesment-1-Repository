@@ -1,0 +1,31 @@
+/* Remove default borders */
+#A, #B, #C, #D {
+    border: none;
+}
+
+/* div A */
+#A {
+    border: 6px solid purple;
+    box-shadow: 10px 10px 20px red;
+}
+
+/* div B */
+#B {
+    border: 6px solid limegreen;
+    box-shadow: inset 15px 0 25px black;
+}
+
+/* div C */
+#C {
+    border-radius: 30px;
+    border: 8px solid orange;
+    box-shadow:
+        0 0 0 10px blue,
+        0 0 0 20px red,
+        0 0 0 30px green;
+}
+
+/* div D */
+#D {
+    border: 6px solid brown;
+}
